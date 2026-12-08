@@ -1,0 +1,46 @@
+CBP AIRPORT WAIT TIMES: DATA QUALITY REPORT
+
+FILES
+  Awt.cbp.gov_JFK_A471_2023-05-03_to_2026-11-27.csv: 29928 rows read
+  Awt.cbp.gov_MIA_2023-03-05-2026-27-11.csv: 54269 rows read
+
+DUPLICATES
+  rows read from all files:          84197
+  hours that appeared more than once: 0
+  of those, total passengers differ:  0
+  rows kept (one per terminal-hour):  84197
+
+CHECKS ON THE KEPT ROWS (failed / checked)
+  wait bands + excluded = total: 0 / 84197
+  US + non-US = total: 0 / 84197
+  wait_max below wait_avg: 0
+  wait_us_max below wait_us_avg: 0
+  wait_non_us_max below wait_non_us_avg: 0
+  negative numbers: 0
+  rows with flights but 0 passengers: 0
+
+EMPTY CELLS PER COLUMN (kept rows)
+
+COVERAGE PER TERMINAL
+  JFK | Terminal 4 (IAT)
+    first date 2023-05-03, last date 2026-11-27
+    days in range 1305, days with no rows at all 1
+    hours reported by CBP 29928, hours filled with zero 1368
+    passengers 24042339, flights 118382
+    days with no rows: 2026-02-23
+  MIA | Central Terminal
+    first date 2023-05-03, last date 2026-11-27
+    days in range 1305, days with no rows at all 18
+    hours reported by CBP 5583, hours filled with zero 25305
+    passengers 2157822, flights 9643
+    days with no rows: 2023-11-22, 2023-12-31, 2024-06-18, 2024-08-14, 2024-09-06, 2024-11-28, 2024-12-25, 2025-01-01, 2025-01-11, 2025-08-25, 2025-08-26, 2025-09-28, 2025-12-25, 2026-02-11, 2026-03-16, 2026-03-17, 2026-08-23, 2026-11-26
+  MIA | North Terminal
+    first date 2023-05-03, last date 2026-11-27
+    days in range 1305, days with no rows at all 0
+    hours reported by CBP 23573, hours filled with zero 7747
+    passengers 25729216, flights 182005
+  MIA | South Terminal
+    first date 2023-05-03, last date 2026-11-27
+    days in range 1305, days with no rows at all 0
+    hours reported by CBP 25113, hours filled with zero 6207
+    passengers 12959492, flights 69856
