@@ -1,0 +1,49 @@
+Benchmark regression tree: 363 leaves, depth 14.
+Top of the tree (first 3 splits):
+
+|--- flights <= 4.50
+|   |--- flights <= 2.50
+|   |   |--- flights <= 1.50
+|   |   |   |--- flights <= 0.50
+|   |   |   |   |--- value: [0.00]
+|   |   |   |--- flights >  0.50
+|   |   |   |   |--- truncated branch of depth 9
+|   |   |--- flights >  1.50
+|   |   |   |--- load_same_hour_28d <= 215.97
+|   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- load_same_hour_28d >  215.97
+|   |   |   |   |--- truncated branch of depth 10
+|   |--- flights >  2.50
+|   |   |--- load_same_hour_28d <= 192.35
+|   |   |   |--- flights <= 3.50
+|   |   |   |   |--- truncated branch of depth 9
+|   |   |   |--- flights >  3.50
+|   |   |   |   |--- truncated branch of depth 9
+|   |   |--- load_same_hour_28d >  192.35
+|   |   |   |--- flights <= 3.50
+|   |   |   |   |--- truncated branch of depth 10
+|   |   |   |--- flights >  3.50
+|   |   |   |   |--- truncated branch of depth 10
+|--- flights >  4.50
+|   |--- flights <= 7.50
+|   |   |--- load_same_hour_28d <= 194.22
+|   |   |   |--- flights <= 5.50
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |   |--- flights >  5.50
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |--- load_same_hour_28d >  194.22
+|   |   |   |--- flights <= 5.50
+|   |   |   |   |--- truncated branch of depth 9
+|   |   |   |--- flights >  5.50
+|   |   |   |   |--- truncated branch of depth 9
+|   |--- flights >  7.50
+|   |   |--- load_same_hour_28d <= 187.26
+|   |   |   |--- flights <= 8.50
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- flights >  8.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |--- load_same_hour_28d >  187.26
+|   |   |   |--- flights <= 9.50
+|   |   |   |   |--- truncated branch of depth 6
+|   |   |   |--- flights >  9.50
+|   |   |   |   |--- truncated branch of depth 4

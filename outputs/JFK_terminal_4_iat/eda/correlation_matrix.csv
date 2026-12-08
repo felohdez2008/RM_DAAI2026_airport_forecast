@@ -1,0 +1,8 @@
+,Passengers,Flights,Booths open,Average wait,Longest wait,Non-US passengers,Global Entry
+Passengers,1.0,0.922,0.665,0.194,0.354,0.852,0.828
+Flights,0.922,1.0,0.549,0.164,0.328,0.765,0.734
+Booths open,0.665,0.549,1.0,0.151,0.211,0.671,0.53
+Average wait,0.194,0.164,0.151,1.0,0.891,0.37,0.014
+Longest wait,0.354,0.328,0.211,0.891,1.0,0.467,0.192
+Non-US passengers,0.852,0.765,0.671,0.37,0.467,1.0,0.537
+Global Entry,0.828,0.734,0.53,0.014,0.192,0.537,1.0

@@ -1,11 +1,11 @@
 CBP AIRPORT WAIT TIMES: DATA QUALITY REPORT
 
 FILES
-  Awt.cbp.gov_JFK_A471_2023-05-03_to_2026-11-27.csv: 29928 rows read
-  Awt.cbp.gov_MIA_2023-03-05-2026-27-11.csv: 54269 rows read
+  Awt.cbp.gov_JFK_A471_2023-05-03_to_2026-11-27.csv : 29928 rows read
+  Awt.cbp.gov_MIA_2023-03-05-2026-27-11.csv : 54269 rows read
 
 DUPLICATES
-  rows read from all files:          84197
+  rows read from all files:           84197
   hours that appeared more than once: 0
   of those, total passengers differ:  0
   rows kept (one per terminal-hour):  84197

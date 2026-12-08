@@ -1,0 +1,11 @@
+,value
+First date,2023-05-03
+Last date,2026-11-27
+Days in range,1305
+"Days with no data at all (kept empty, not used)",1
+Hours in range,31320
+Hours reported by CBP,29928
+Hours with no flight (set to 0 passengers),1368
+Share of usable hours with 0 passengers,0.044
+Extreme peak hours (kept),14
+Mean passengers per reported hour,803.3
